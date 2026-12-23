@@ -40,7 +40,7 @@ source = "vcs"
 version-file = "src/check_spdx_header/_version.py"
 
 [tool.hatch.envs.default]
-dependencies = ["pre-commit==4.7.0", "pytest==9.1.1", "basedpyright==1.40.2"]
+dependencies = ["pre-commit==4.7.0", "pytest==9.1.1", "basedpyright==1.40.3"]
 post-install-commands = ["hatch run pre-commit:install"]
 
 [tool.hatch.envs.hatch-test]
@@ -59,7 +59,7 @@ python = ["3.15", "3.14", "3.13", "3.12", "3.11", "3.10"]
 
 [tool.hatch.envs.types]
 post-install-commands = []
-extra-dependencies = ["basedpyright==1.40.2"]
+extra-dependencies = ["basedpyright==1.40.3"]
 
 [tool.hatch.envs.types.scripts]
 check = "basedpyright {args:src/check_spdx_header tests}"
